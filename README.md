@@ -4,7 +4,7 @@ PathFinder is an Expo React Native app for live route tracking with local activi
 
 ## Repository
 
-GitHub: `https://github.com/<your-username>/PathFinder`
+GitHub: `https://github.com/KokiAleksov/PathFinder`
 
 ## Setup
 
