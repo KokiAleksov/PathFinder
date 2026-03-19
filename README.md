@@ -1,50 +1,46 @@
-# Welcome to your Expo app 👋
+# PathFinder
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+PathFinder is an Expo React Native app for live route tracking with local activity history.
 
-## Get started
+## Repository
 
-1. Install dependencies
+GitHub: `https://github.com/<your-username>/PathFinder`
+
+## Setup
+
+1. Install dependencies:
 
    ```bash
    npm install
    ```
 
-2. Start the app
+2. Add your MapTiler API key:
+
+   - Copy `.env.example` to `.env`
+   - Set `EXPO_PUBLIC_MAPTILER_KEY=<your_key>`
+
+3. Start the app:
 
    ```bash
-   npx expo start
+   npm start -- --clear
    ```
 
-In the output, you'll find options to open the app in a
+## Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Live map with MapTiler tiles
+- Real-time GPS tracking and route polyline
+- Live duration and distance stats
+- Stop and save activities to AsyncStorage
+- History list with detail route replay
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## AI Tools Used
 
-## Get a fresh project
+- Cursor
+- ChatGPT
 
-When you're ready, run:
+They helped speed up implementation, debugging, UI iteration, and architecture decisions (hooks, state management, and map integration).
 
-```bash
-npm run reset-project
-```
+## Biggest Vibe Coding Challenge
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+The biggest challenge was showing the walked route and rendering the map correctly at the same time in the Activity Details screen.  
+This required iterative fixes around map rendering behavior, tile loading, camera region handling, and route polyline display.
